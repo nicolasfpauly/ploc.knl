@@ -1,6 +1,6 @@
 # PLOC
 
-PLOC is a water-inspired synth for the **original Teenage Engineering OP-1** running **Hundekraft**. Play drops, bursts of spray and ripples as pitched sounds, with a tap that turns as you change FLOW.
+Play drops, spray and ripples on the original OP-1 with Hundekraft.
 
 ![Rendered preview of the PLOC screen](docs/PLOC-0.6.2-OLED-preview.png)
 

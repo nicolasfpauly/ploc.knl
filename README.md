@@ -6,7 +6,7 @@ Play drops, spray and ripples.
 
 [Download ploc.knl](plugins/hundekraft-3.3/ploc.knl?raw=true) · [Guide](https://nicolasfpauly.github.io/Qennel/knl/#ploc) · [Presets](plugins/hundekraft-3.3/ploc-0.7.0-rc1-install.zip?raw=true)
 
-<img src="images/ploc.svg" alt="PLOC control layout shared with 0.6.2" width="640">
+<img src="images/ploc.svg?v=d9066922" alt="PLOC control layout shared with 0.6.2" width="640">
 
 ## Controls
 

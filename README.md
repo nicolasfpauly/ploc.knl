@@ -4,6 +4,12 @@
 
 Original OP-1 · HK 3.4 beta 35 · Blackfin GCC 7.3.0. Local SDK checks only. Hardware testing pending.
 
+**Install [standalone ploc.knl](plugins/hundekraft-3.4/ploc.knl?raw=true)** · 0.7.0-hk35 · 26,602 bytes of RAM. Remove plocctrl and replace any previous ploc. All seven controls are built in. The 3.3 presets still apply.
+
+To rebuild, set KENNEL to the beta 35 ext/kennel directory and TC to the Blackfin toolchain root. Run `python3 source/tools/build-beta35.py` with Clang installed. The script stages SDK page accessors and runs three host tests before packing.
+
+Legacy comparison only, do not combine with the standalone build
+
 - [ploc.knl](plugins/ploc.knl?raw=true) · 25,926 bytes of RAM
 - [plocctrl.knl](plugins/plocctrl.knl?raw=true) · 1,118 bytes of RAM
 

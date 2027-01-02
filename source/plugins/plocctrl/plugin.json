@@ -1,1 +1,2 @@
-{"name":"plocctrl","kind":"feature","loadable":true,"symbol":"FEATURE_plocctrl","sources":["plocctrl.c"],"claims":["key:synth:ploc-editor"],"author":"Nicolas Franck Pauly","version":"0.6.1"}
+{
+  "plugin_api": 1, "cflags": ["-DOP1_ENG_PAGE_RAW"],"name":"plocctrl","kind":"feature","loadable":true,"symbol":"FEATURE_plocctrl","sources":["plocctrl.c"],"claims":["key:synth:ploc-editor"],"author":"Nicolas Franck Pauly","version":"0.6.1"}

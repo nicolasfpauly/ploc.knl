@@ -1,5 +1,15 @@
 # PLOC
 
+## Beta 35 review
+
+Original OP-1 · HK 3.4 beta 35 · Blackfin GCC 7.3.0. Local SDK checks only. Hardware testing pending.
+
+- [ploc.knl](plugins/ploc.knl?raw=true) · 25,926 bytes of RAM
+- [plocctrl.knl](plugins/plocctrl.knl?raw=true) · 1,118 bytes of RAM
+
+Both components retain the legacy API 1 page handshake. Test them together.
+
+
 Play drops, spray and ripples.
 
 0.7.0 RC1 · HK 3.3 · OP-1 original
